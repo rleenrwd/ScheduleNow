@@ -1,0 +1,24 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Build output
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+
+# Runtime logs
+*.log
+Login_History.txt
+
+# Local configuration
+App.local.config
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Archives
+*.zip
